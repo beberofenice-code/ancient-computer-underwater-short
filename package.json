@@ -1,0 +1,26 @@
+{
+  "name": "cartoon-3d-short-starter",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/bundler": "4.0.545",
+    "@remotion/cli": "4.0.545",
+    "@remotion/renderer": "4.0.545",
+    "@remotion/three": "4.0.545",
+    "postprocessing": "6.39.6",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.545",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.8.3"
+  }
+}
